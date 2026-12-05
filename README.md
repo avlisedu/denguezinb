@@ -1,13 +1,29 @@
-# denguezinb
+# Climate, seasonality and excess zeros in dengue incidence: evidence from Pernambuco, Brazil
 
-Data and R code for the article "Climate and built environment drivers of dengue incidence under excess zeros: evidence from Pernambuco, Brazil".
+**Eduardo da Silva**<sup>1,\*</sup> [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--2455--2294-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-2455-2294)
+and **Maisa Mendonça Silva**<sup>1</sup> [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4223--2769-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4223-2769)
 
-The analysis models monthly confirmed dengue cases in the municipalities of Pernambuco, Brazil (January 2020 to June 2023), with a zero-inflated negative binomial (ZINB) mixed model:
+<sup>1</sup> Department of Production Engineering, Federal University of Pernambuco, Recife, Brazil
 
-- **Count part:** climate variables, region-specific seasonality and year effects.
-- **Zero-inflation part:** sanitation indicators.
+<sup>\*</sup> Corresponding author: eduardo.es@ufpe.br
 
-## Repository structure
+Manuscript submitted to the *International Journal of Biometeorology*.
+
+## Abstract
+
+Dengue incidence in Pernambuco, north-eastern Brazil, is highly heterogeneous: in a given month, many municipalities report no confirmed cases while others record hundreds. We analysed monthly confirmed cases in 107 municipalities from January 2020 to June 2023 (3,445 municipality-months; 59.9% zeros) with a zero-inflated negative binomial (ZINB) model including municipality- and observation-level random intercepts, a population offset, mesoregion-specific calendar-month effects and year effects. The count component included station-based maximum and minimum temperature, previous-month precipitation and gridded relative humidity (TerraClimate); sanitation indicators and population size entered the zero-inflation component. The ZINB had the lowest AIC among Poisson, negative binomial, zero-inflated Poisson and hurdle alternatives, with adequate residual diagnostics. Relative humidity was the most consistent climatic correlate of incidence (incidence rate ratio 1.66 per 10 percentage points; 95% CI 1.33–2.06) and remained positive in all sensitivity analyses. The negative association between maximum temperature and incidence observed without seasonal adjustment reflected seasonal confounding, because the hottest months are the driest; after adjustment, maximum temperature and precipitation were not associated with incidence, and minimum temperature only weakly and inconsistently. In the zero-inflation component, higher water supply coverage (odds ratio 0.65 per 10 percentage points; 0.55–0.78) and larger population were associated with a lower probability of excess zeros, which we interpret as markers of urbanization and surveillance capacity rather than as protective effects. Most zero counts were consistent with low expected incidence in small municipalities. Accounting for seasonality and for the origin of zero counts is essential when interpreting climate–dengue associations estimated from surveillance data.
+
+**Keywords:** Dengue; Zero-inflated negative binomial; Relative humidity; Seasonal confounding; Sanitation; Surveillance data.
+
+## How to cite
+
+The data and code are available for academic and non-commercial use. If you use them, please cite the article. The full reference will be added here after publication.
+
+## About this repository
+
+This repository contains the data and R code that reproduce every table, figure and number reported in the article and in its supplementary material (Online Resource 1).
+
+### Structure
 
 ```
 denguezinb/
@@ -28,7 +44,7 @@ denguezinb/
     └── logs/              console output of each step and sessionInfo
 ```
 
-## How to run
+### How to run
 
 Install R (version 4.5.1 was used) and the packages:
 
@@ -47,7 +63,7 @@ The run takes about 9 minutes on a laptop (Apple M2).
 
 Each step can also be run on its own, for example `Rscript code/04_final_model.R`, once the steps before it have been run.
 
-## Data
+### Data
 
 | File | Content | Source |
 |---|---|---|
@@ -69,7 +85,7 @@ The coverage variables (`water_coverage`, `sewage_coverage`, `waste_collection`)
 
 The station humidity series (`humidity`) is mostly a placeholder value of 10 and is not used. Relative humidity comes from TerraClimate.
 
-## Analysis steps
+### Analysis steps
 
 | Step | Script | What it does | Main outputs |
 |---|---|---|---|
@@ -86,7 +102,7 @@ The station humidity series (`humidity`) is mostly a placeholder value of 10 and
 | 11 | `11_figures_descriptive.R` | Figs. 1–5 | `results/figures/Fig1`–`Fig5` |
 | 12 | `12_figures_model.R` | Figs. 6–7 | `results/figures/Fig6`, `Fig7`, `T_municipal_estimates.csv` |
 
-## Where each result is
+### Where each result is
 
 | Article | File in `results/tables/` |
 |---|---|
@@ -101,7 +117,7 @@ The station humidity series (`humidity`) is mostly a placeholder value of 10 and
 | Tables S6–S8 (lags) | `T_lags_single.csv`, `T_lags_distributed.csv`, `T_lags_best.csv` |
 | Other numbers in the text | `T_text_numbers.csv`, `T_seasonal_correlations.csv`, `T_nonlinear_humidity_tmax_seasonal.csv`, `T_hurdle_check.csv`, `T_final_zero_part_logpop.csv`, `T_final_zprob_water_IQR.csv` |
 
-## Reproducibility
+### Reproducibility
 
 The simulation-based diagnostics (DHARMa) use `set.seed(2026)`, so repeated runs give the same results.
 
