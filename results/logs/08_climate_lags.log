@@ -1,0 +1,8 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+Common sample: 3291 observations, 107 municipalities, 202004 - 202306 
+Best lags: precip 0, hum 2, tmax 0, tmin 2 

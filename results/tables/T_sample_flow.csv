@@ -1,0 +1,5 @@
+"step","observations","municipalities"
+"Full panel (185 municipalities x 42 months)",7770,185
+"With SNIS sanitation indicators available",3546,107
+"... and CPRH solid-waste data available",3522,107
+"... and previous-month precipitation available (analytic sample)",3445,107

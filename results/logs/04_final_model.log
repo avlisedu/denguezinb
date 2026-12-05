@@ -1,0 +1,198 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+3: package ‘spdep’ was built under R version 4.5.2 
+4: package ‘spData’ was built under R version 4.5.2 
+ Family: nbinom2  ( log )
+Formula:          
+dengue_cases ~ temp_max + temp_min + precipitation_lag1 + hum10 +  
+    meso_month + year + offset(log(population)) + (1 | muni) +      (1 | obs)
+Zero inflation:                
+~water_coverage + sewage_coverage + waste_collection + basic_sanitation_plan + 
+    solid_waste_per_1000 + log_pop
+Data: data
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  11829.2   12302.3   -5837.6   11675.2      3368 
+
+Random effects:
+
+Conditional model:
+ Groups Name        Variance Std.Dev.
+ muni   (Intercept) 1.6703   1.2924  
+ obs    (Intercept) 0.2734   0.5229  
+Number of obs: 3445, groups:  muni, 107; obs, 3445
+
+Dispersion parameter for nbinom2 family (): 0.572 
+
+Conditional model:
+                                   Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                      -1.434e+01  1.517e+00  -9.455  < 2e-16 ***
+temp_max                          4.272e-02  2.976e-02   1.435 0.151201    
+temp_min                         -7.422e-02  3.611e-02  -2.056 0.039809 *  
+precipitation_lag1                5.356e-05  5.837e-04   0.092 0.926880    
+hum10                             5.042e-01  1.109e-01   4.547 5.44e-06 ***
+meso_monthSão Francisco.01       -8.734e-02  7.005e-01  -0.125 0.900782    
+meso_monthAgreste.01             -1.862e+00  5.828e-01  -3.194 0.001401 ** 
+meso_monthZona da Mata.01        -1.502e-01  7.946e-01  -0.189 0.850021    
+meso_monthMetropolitan Recife.01  1.786e-01  6.574e-01   0.272 0.785859    
+meso_monthSertão.02               5.173e-01  4.036e-01   1.282 0.199859    
+meso_monthSão Francisco.02        1.241e+00  6.375e-01   1.947 0.051536 .  
+meso_monthAgreste.02             -3.866e-01  5.220e-01  -0.741 0.458969    
+meso_monthZona da Mata.02         3.936e-01  7.621e-01   0.517 0.605501    
+meso_monthMetropolitan Recife.02  7.260e-01  6.311e-01   1.150 0.249951    
+meso_monthSertão.03               1.587e+00  4.069e-01   3.902 9.56e-05 ***
+meso_monthSão Francisco.03        1.885e+00  6.269e-01   3.007 0.002636 ** 
+meso_monthAgreste.03              2.084e-01  5.278e-01   0.395 0.692983    
+meso_monthZona da Mata.03         5.127e-01  7.737e-01   0.663 0.507536    
+meso_monthMetropolitan Recife.03  1.326e+00  6.457e-01   2.054 0.039951 *  
+meso_monthSertão.04               2.407e+00  4.140e-01   5.814 6.10e-09 ***
+meso_monthSão Francisco.04        2.150e+00  6.180e-01   3.479 0.000504 ***
+meso_monthAgreste.04              8.462e-01  5.219e-01   1.621 0.104950    
+meso_monthZona da Mata.04         1.031e+00  7.602e-01   1.357 0.174814    
+meso_monthMetropolitan Recife.04  1.409e+00  6.530e-01   2.157 0.030986 *  
+meso_monthSertão.05               2.274e+00  4.096e-01   5.553 2.80e-08 ***
+meso_monthSão Francisco.05        1.866e+00  6.270e-01   2.977 0.002914 ** 
+meso_monthAgreste.05              7.830e-01  5.612e-01   1.395 0.162988    
+meso_monthZona da Mata.05         1.001e+00  7.778e-01   1.287 0.198143    
+meso_monthMetropolitan Recife.05  1.365e+00  6.624e-01   2.060 0.039388 *  
+meso_monthSertão.06               1.732e+00  4.240e-01   4.085 4.40e-05 ***
+meso_monthSão Francisco.06        1.818e+00  6.270e-01   2.900 0.003735 ** 
+meso_monthAgreste.06              3.898e-01  5.982e-01   0.652 0.514647    
+meso_monthZona da Mata.06         1.383e+00  7.889e-01   1.753 0.079521 .  
+meso_monthMetropolitan Recife.06  1.475e+00  6.799e-01   2.169 0.030055 *  
+meso_monthSertão.07               9.373e-01  4.356e-01   2.152 0.031428 *  
+meso_monthSão Francisco.07        1.488e+00  6.424e-01   2.317 0.020510 *  
+meso_monthAgreste.07              2.138e-01  5.936e-01   0.360 0.718751    
+meso_monthZona da Mata.07         1.255e+00  8.352e-01   1.502 0.133063    
+meso_monthMetropolitan Recife.07  1.520e+00  6.706e-01   2.267 0.023385 *  
+meso_monthSertão.08               2.409e-01  4.799e-01   0.502 0.615648    
+meso_monthSão Francisco.08        7.764e-01  6.754e-01   1.150 0.250325    
+meso_monthAgreste.08             -6.833e-01  6.066e-01  -1.127 0.259945    
+meso_monthZona da Mata.08        -4.218e-02  8.366e-01  -0.050 0.959786    
+meso_monthMetropolitan Recife.08  1.309e+00  6.713e-01   1.951 0.051112 .  
+meso_monthSertão.09              -2.538e-02  4.927e-01  -0.052 0.958914    
+meso_monthSão Francisco.09        4.491e-02  7.235e-01   0.062 0.950500    
+meso_monthAgreste.09             -7.012e-01  5.580e-01  -1.257 0.208882    
+meso_monthZona da Mata.09         1.005e+00  8.115e-01   1.239 0.215429    
+meso_monthMetropolitan Recife.09  1.026e+00  6.445e-01   1.592 0.111319    
+meso_monthSertão.10              -2.195e-01  5.076e-01  -0.432 0.665489    
+meso_monthSão Francisco.10       -5.814e-01  7.813e-01  -0.744 0.456809    
+meso_monthAgreste.10             -8.494e-01  5.441e-01  -1.561 0.118523    
+meso_monthZona da Mata.10        -1.223e+00  8.495e-01  -1.439 0.150071    
+meso_monthMetropolitan Recife.10  7.803e-01  6.439e-01   1.212 0.225563    
+meso_monthSertão.11              -7.477e-01  4.918e-01  -1.520 0.128460    
+meso_monthSão Francisco.11       -7.575e-01  7.371e-01  -1.028 0.304120    
+meso_monthAgreste.11             -1.173e+00  5.526e-01  -2.123 0.033794 *  
+meso_monthZona da Mata.11         6.844e-01  8.397e-01   0.815 0.415046    
+meso_monthMetropolitan Recife.11  5.840e-01  6.502e-01   0.898 0.369053    
+meso_monthSertão.12              -3.796e-01  4.766e-01  -0.796 0.425755    
+meso_monthSão Francisco.12       -5.773e-01  7.255e-01  -0.796 0.426157    
+meso_monthAgreste.12             -2.100e+00  5.839e-01  -3.597 0.000322 ***
+meso_monthZona da Mata.12        -1.525e-01  8.294e-01  -0.184 0.854083    
+meso_monthMetropolitan Recife.12  1.106e-01  6.453e-01   0.171 0.863971    
+year2021                         -1.102e-01  1.199e-01  -0.918 0.358416    
+year2022                         -1.276e-01  1.224e-01  -1.043 0.296974    
+year2023                         -1.123e+00  1.562e-01  -7.193 6.35e-13 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Zero-inflation model:
+                      Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            8.58766    1.96385   4.373 1.23e-05 ***
+water_coverage        -4.26798    0.90621  -4.710 2.48e-06 ***
+sewage_coverage        0.92716    0.63528   1.459   0.1444    
+waste_collection       2.75156    1.07024   2.571   0.0101 *  
+basic_sanitation_plan -1.95199    1.88824  -1.034   0.3012    
+solid_waste_per_1000  -0.02109    0.01990  -1.060   0.2892    
+log_pop               -0.91640    0.21871  -4.190 2.79e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+fitting Poisson | municipality RE 
+fitting Negative binomial | municipality RE 
+fitting ZIP | municipality RE 
+fitting ZINB | municipality RE 
+fitting Hurdle NB | municipality RE 
+fitting ZINB, intercept-only zero part | municipality RE 
+fitting Poisson | municipality + observation RE 
+fitting Negative binomial | municipality + observation RE 
+fitting ZIP | municipality + observation RE 
+fitting ZINB | municipality + observation RE 
+fitting Hurdle NB | municipality + observation RE 
+fitting ZINB, intercept-only zero part | municipality + observation RE 
+There were 18 warnings (use warnings() to see them)
+                            model                random_effects   AIC   BIC
+1                         Poisson               municipality RE 41966 42384
+2               Negative binomial               municipality RE 11874 12298
+3                             ZIP               municipality RE 34879 35340
+4                            ZINB               municipality RE 11836 12303
+5                       Hurdle NB               municipality RE 12456 12923
+6  ZINB, intercept-only zero part               municipality RE 11876 12306
+7                         Poisson municipality + observation RE 11896 12320
+8               Negative binomial municipality + observation RE 11864 12294
+9                             ZIP municipality + observation RE    NA    NA
+10                           ZINB municipality + observation RE 11829 12302
+11                      Hurdle NB municipality + observation RE 12458 12931
+12 ZINB, intercept-only zero part municipality + observation RE 11866 12302
+   logLik df converged exp_zeros zi_ratio  zi_p disp_p obs_zeros      dAIC
+1  -20915 68      TRUE      1661   1.2411 0.000  0.760      2062 30137.196
+2   -5868 69      TRUE      2106   0.9792 0.488  0.720      2062    45.170
+3  -17365 75      TRUE      2099   0.9824 0.448  0.872      2062 23050.127
+4   -5842 76      TRUE      2117   0.9739 0.272  0.808      2062     6.756
+5   -6152 76      TRUE      2063   0.9996 0.976  0.976      2062   626.361
+6   -5868 70      TRUE      2116   0.9746 0.400  0.800      2062    47.170
+7   -5879 69      TRUE      2089   0.9871 0.616  0.400      2062    67.121
+8   -5862 70      TRUE      2101   0.9814 0.536  0.704      2062    34.534
+9      NA 76     FALSE      2121   0.9723 0.328  0.896      2062        NA
+10  -5838 77      TRUE      2110   0.9772 0.432  0.792      2062     0.000
+11  -6152 77      TRUE      2062   0.9998 0.992  0.944      2062   628.361
+12  -5862 71      TRUE      2102   0.9811 0.528  0.752      2062    36.534
+        dBIC
+1  30090.374
+2      4.492
+3  23046.317
+4      9.091
+5    628.695
+6     12.637
+7     26.443
+8      0.000
+9         NA
+10     8.479
+11   636.840
+12     8.145
+Warning messages:
+1: In (function (start, objective, gradient = NULL, hessian = NULL,  :
+  NA/NaN function evaluation
+2: In finalizeTMB(TMBStruc, obj, fit, h, data.tmb.old) :
+  Model convergence problem; non-positive-definite Hessian matrix. See vignette('troubleshooting')
+3: In finalizeTMB(TMBStruc, obj, fit, h, data.tmb.old) :
+  Model convergence problem; false convergence (8). See vignette('troubleshooting'), help('diagnose')
+4: In finalizeTMB(TMBStruc, obj, fit, h, data.tmb.old) :
+  Model convergence problem; non-positive-definite Hessian matrix. See vignette('troubleshooting')
+Registered S3 method overwritten by 'ape':
+  method   from 
+  plot.mst spdep
+                                      model dispersion_p zero_inflation_ratio
+1                               Final model        0.748                0.977
+2 Final + own and neighbours' incidence t-1        0.060                1.026
+  zero_inflation_p median_lag1_acf moran_invdist p_invdist moran_5nn p_5nn
+1            0.416         0.22161       0.00426      0.35   -0.0261 0.616
+2            0.172         0.00316      -0.02228      0.38   -0.0117 0.516
+sensitivity: Final model 
+sensitivity: Without year effects 
+sensitivity: State-wide calendar month + year 
+sensitivity: No seasonal or year terms 
+sensitivity: Without humidity 
+sensitivity: Humidity at t-1 
+sensitivity: TerraClimate temperature and precipitation 
+sensitivity: Station precipitation as recorded (missing as 0) 
+sensitivity: + COVID-19 emergency indicator 
+sensitivity: Post-emergency months only 
+sensitivity: + own and neighbours' incidence t-1 
+sensitivity: Excluding Recife 
+sensitivity: Municipalities with own temperature station 
+sensitivity: Excluding top 1% incidence 
+sensitivity: Zero part without log(population) 

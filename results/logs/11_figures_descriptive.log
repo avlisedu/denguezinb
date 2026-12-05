@@ -1,0 +1,9 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+Spherical geometry (s2) switched off
+Fig. 1 panel heights: top 36.2 mm, bottom 28.8 mm
+saved Fig1_study_area (svg, png, tiff)
+saved Fig2_workflow (svg, png, tiff)
+saved Fig3_incidence_maps (svg, png, tiff)
+saved Fig4_incidence_by_mesoregion (svg, png, tiff)
+saved Fig5_seasonal_cycle (svg, png, tiff)

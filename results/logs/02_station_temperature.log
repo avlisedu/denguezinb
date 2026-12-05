@@ -1,0 +1,6 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+Station-months: 992 | stations: 40 | removed: Tmax 9 Tmin 14 
+
+    mesoregion median               station TerraClimate + offset 
+                 6767                   775                   228 

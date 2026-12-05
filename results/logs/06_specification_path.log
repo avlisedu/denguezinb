@@ -1,0 +1,42 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+                                        spec               term
+   1. Original covariates, no seasonal terms           temp_max
+   1. Original covariates, no seasonal terms           temp_min
+   1. Original covariates, no seasonal terms precipitation_lag1
+   2. + relative humidity, no seasonal terms           temp_max
+   2. + relative humidity, no seasonal terms           temp_min
+   2. + relative humidity, no seasonal terms precipitation_lag1
+   2. + relative humidity, no seasonal terms              hum10
+ 3. Original covariates + mesoregion x month           temp_max
+ 3. Original covariates + mesoregion x month           temp_min
+ 3. Original covariates + mesoregion x month precipitation_lag1
+                                   4. + year           temp_max
+                                   4. + year           temp_min
+                                   4. + year precipitation_lag1
+        5. + relative humidity (final model)           temp_max
+        5. + relative humidity (final model)           temp_min
+        5. + relative humidity (final model) precipitation_lag1
+        5. + relative humidity (final model)              hum10
+                  ci            p      AIC
+ 0.909 (0.873-0.946) 2.981755e-06 12306.56
+ 0.951 (0.908-0.997) 3.533408e-02 12306.56
+ 1.040 (1.030-1.050) 8.607864e-16 12306.56
+ 1.048 (1.006-1.092) 2.333614e-02 12040.06
+ 0.921 (0.881-0.962) 2.041783e-04 12040.06
+ 1.012 (1.003-1.022) 8.877526e-03 12040.06
+ 3.282 (2.849-3.780) 4.787981e-61 12040.06
+ 1.142 (1.082-1.206) 1.389727e-06 11902.86
+ 0.846 (0.789-0.907) 2.448787e-06 11902.86
+ 1.008 (0.997-1.019) 1.665345e-01 11902.86
+ 1.046 (0.986-1.109) 1.325717e-01 11848.04
+ 0.916 (0.853-0.984) 1.573944e-02 11848.04
+ 1.004 (0.992-1.015) 5.147607e-01 11848.04
+ 1.044 (0.985-1.106) 1.512012e-01 11829.19
+ 0.928 (0.865-0.997) 3.980903e-02 11829.19
+ 1.001 (0.989-1.012) 9.268800e-01 11829.19
+ 1.656 (1.332-2.057) 5.438202e-06 11829.19

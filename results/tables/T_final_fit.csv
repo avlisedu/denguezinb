@@ -1,0 +1,10 @@
+"stat","value"
+"n",3445
+"AIC",11829.192975204
+"BIC",12302.3332723295
+"logLik",-5837.59648760202
+"theta (NB2 dispersion)",0.571914536145236
+"var municipality",1.67033176600918
+"var observation",0.273388533701202
+"seasonal terms (mesoregion x month)",59
+"year terms",3

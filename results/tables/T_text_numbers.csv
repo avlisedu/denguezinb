@@ -1,0 +1,84 @@
+"section","quantity","value"
+"2.2","share of analytic municipality-months with a valid own-station Tmax record",0.158
+"2.2","share of analytic municipality-months with a valid own-station Tmin record",0.157
+"2.2","r, station-based vs TerraClimate Tmax (full panel, after quality control)",0.735
+"2.2","r, station-based vs TerraClimate Tmin (full panel, after quality control)",0.766
+"2.2","relative humidity, mean (analytic sample, %)",72.4
+"2.2","relative humidity, minimum (analytic sample, %)",40
+"2.2","relative humidity, maximum (analytic sample, %)",92.6
+"3.1","confirmed cases, analytic sample",29515
+"3.1","zero municipality-months, analytic sample",2062
+"3.1","confirmed cases in Recife, 2021",7025
+"3.1","state incidence per 100,000, 2020",110.5
+"3.1","median municipal incidence per 100,000, 2020",16.6
+"3.1","municipalities with at least one case, 2020",144
+"3.1","state incidence per 100,000, 2021",167.5
+"3.1","median municipal incidence per 100,000, 2021",18
+"3.1","municipalities with at least one case, 2021",155
+"3.1","state incidence per 100,000, 2022",91.8
+"3.1","median municipal incidence per 100,000, 2022",38.6
+"3.1","municipalities with at least one case, 2022",163
+"3.1","state incidence per 100,000, 2023",23.1
+"3.1","median municipal incidence per 100,000, 2023",3.3
+"3.1","municipalities with at least one case, 2023",104
+"3.1","peak month of incidence, Sertão",5
+"3.1","peak month of relative humidity, Sertão",5
+"3.1","peak month of precipitation, Sertão",3
+"3.1","peak month of maximum temperature, Sertão",10
+"3.1","lowest monthly mean relative humidity (%), Sertão",52
+"3.1","highest monthly mean relative humidity (%), Sertão",78
+"3.1","peak month of incidence, São Francisco",5
+"3.1","peak month of relative humidity, São Francisco",5
+"3.1","peak month of precipitation, São Francisco",3
+"3.1","peak month of maximum temperature, São Francisco",10
+"3.1","lowest monthly mean relative humidity (%), São Francisco",48
+"3.1","highest monthly mean relative humidity (%), São Francisco",72
+"3.1","peak month of incidence, Agreste",5
+"3.1","peak month of relative humidity, Agreste",6
+"3.1","peak month of precipitation, Agreste",6
+"3.1","peak month of maximum temperature, Agreste",11
+"3.1","lowest monthly mean relative humidity (%), Agreste",69
+"3.1","highest monthly mean relative humidity (%), Agreste",85
+"3.1","peak month of incidence, Zona da Mata",6
+"3.1","peak month of relative humidity, Zona da Mata",6
+"3.1","peak month of precipitation, Zona da Mata",5
+"3.1","peak month of maximum temperature, Zona da Mata",11
+"3.1","lowest monthly mean relative humidity (%), Zona da Mata",72
+"3.1","highest monthly mean relative humidity (%), Zona da Mata",83
+"3.1","peak month of incidence, Metropolitan Recife",7
+"3.1","peak month of relative humidity, Metropolitan Recife",6
+"3.1","peak month of precipitation, Metropolitan Recife",5
+"3.1","peak month of maximum temperature, Metropolitan Recife",11
+"3.1","lowest monthly mean relative humidity (%), Metropolitan Recife",73
+"3.1","highest monthly mean relative humidity (%), Metropolitan Recife",83
+"3.1","r, monthly Tmax vs relative humidity (analytic sample)",-0.66
+"3.1","r, precipitation t-1 vs relative humidity (analytic sample)",0.45
+"3.2","NB rate ratio, hum10",1.66
+"3.2","NB rate ratio, lower 95% limit, hum10",1.34
+"3.2","NB rate ratio, upper 95% limit, hum10",2.06
+"3.2","NB rate ratio, temp_max",1.04
+"3.2","NB rate ratio, lower 95% limit, temp_max",0.98
+"3.2","NB rate ratio, upper 95% limit, temp_max",1.1
+"3.2","NB rate ratio, temp_min",0.93
+"3.2","NB rate ratio, lower 95% limit, temp_min",0.86
+"3.2","NB rate ratio, upper 95% limit, temp_min",1
+"3.3","final model rate ratio, year2021 vs 2020",0.9
+"3.3","final model rate ratio, lower 95% limit, year2021",0.71
+"3.3","final model rate ratio, upper 95% limit, year2021",1.13
+"3.3","final model rate ratio, year2022 vs 2020",0.88
+"3.3","final model rate ratio, lower 95% limit, year2022",0.69
+"3.3","final model rate ratio, upper 95% limit, year2022",1.12
+"3.3","final model rate ratio, year2023 vs 2020",0.33
+"3.3","final model rate ratio, lower 95% limit, year2023",0.24
+"3.3","final model rate ratio, upper 95% limit, year2023",0.44
+"3.4","mean predicted probability of an excess zero (analytic sample)",0.143
+"3.4","share of zero municipality-months (analytic sample)",0.599
+"3.6","ratio of highest to lowest municipal random effect, exp(u)",229
+"4","median monthly maximum temperature, analytic sample (°C)",33.45
+"4","mean SD of relative humidity within municipality and calendar month (pp)",3
+"4","share of zero months, water coverage tercile 1 (municipal terciles)",0.742
+"4","share of zero months, water coverage tercile 2 (municipal terciles)",0.556
+"4","share of zero months, water coverage tercile 3 (municipal terciles)",0.517
+"4","share of zero months, smallest population tercile, water tercile 1",0.752
+"4","share of zero months, smallest population tercile, water tercile 2",0.732
+"4","share of zero months, smallest population tercile, water tercile 3",0.687

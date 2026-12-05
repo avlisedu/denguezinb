@@ -1,0 +1,21 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘spdep’ was built under R version 4.5.2 
+3: package ‘spData’ was built under R version 4.5.2 
+Precipitation months filled from TerraClimate: 114 in 4 municipalities
+Warning messages:
+1: In poly2nb(pe, queen = TRUE) : some observations have no neighbours;
+if this seems unexpected, try increasing the snap argument.
+2: In poly2nb(pe, queen = TRUE) : neighbour object has 2 sub-graphs;
+if this sub-graph count seems unexpected, try increasing the snap argument.
+Warning message:
+In knn2nb(knearneigh(st_coordinates(st_centroid(st_geometry(pe))),  :
+  neighbour object has 50 sub-graphs
+# A tibble: 4 × 3
+  step                                               observations municipalities
+  <chr>                                                     <int>          <int>
+1 Full panel (185 municipalities x 42 months)                7770            185
+2 With SNIS sanitation indicators available                  3546            107
+3 ... and CPRH solid-waste data available                    3522            107
+4 ... and previous-month precipitation available (a…         3445            107
+Analytic sample: 3445 municipality-months, 107 municipalities, 59.9% zeros

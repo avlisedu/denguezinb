@@ -1,0 +1,11 @@
+"variable","VIF"
+"temp_max",1.99
+"temp_min",1.26
+"precipitation_lag1",1.31
+"tc_humidity",2.09
+"waste_collection",1.68
+"sewage_coverage",1.13
+"water_coverage",1.34
+"basic_sanitation_plan",1.1
+"solid_waste_per_1000",1.29
+"log_pop",1.5

@@ -1,0 +1,19 @@
+Warning messages:
+1: package ‘terra’ was built under R version 4.5.2 
+2: package ‘dplyr’ was built under R version 4.5.2 
+TerraClimate: 11100 municipality-months, 185 municipalities
+                 variable  pearson spearman mean_station mean_grid
+1      precipitation (mm)  0.79912   0.8128         94.2      89.6
+2 maximum temperature (C)  0.70519   0.6900         33.2      28.8
+3 minimum temperature (C)  0.72512   0.7219         19.0      20.9
+4   relative humidity (%) -0.00908  -0.0864         11.8      73.6
+  within_muni_r
+1         0.795
+2         0.702
+3         0.697
+4            NA
+# A tibble: 2 × 4
+  station r_temp_max r_temp_min     n
+  <lgl>        <dbl>      <dbl> <int>
+1 FALSE        0.704      0.721  6090
+2 TRUE         0.702      0.736  1680

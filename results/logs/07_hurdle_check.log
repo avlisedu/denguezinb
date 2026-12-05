@@ -1,0 +1,30 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+fitting ZINB (final) 
+fitting NB 
+fitting Hurdle NB, zero part = sanitation 
+fitting Hurdle NB, zero part = sanitation + climate + season + year 
+fitting Hurdle NB, zero part = all + municipality RE 
+Warning messages:
+1: In (function (start, objective, gradient = NULL, hessian = NULL,  :
+  NA/NaN function evaluation
+2: In (function (start, objective, gradient = NULL, hessian = NULL,  :
+  NA/NaN function evaluation
+3: In (function (start, objective, gradient = NULL, hessian = NULL,  :
+  NA/NaN function evaluation
+                                                        model     AIC     BIC
+1                                                ZINB (final) 11829.2 12302.3
+2                                                          NB 11863.7 12293.9
+3                           Hurdle NB, zero part = sanitation 12457.6 12930.7
+4 Hurdle NB, zero part = sanitation + climate + season + year 12112.2 12990.9
+5                Hurdle NB, zero part = all + municipality RE 11868.8 12753.6
+   df converged zi_ratio  zi_p disp_p     dAIC      dBIC
+1  77      TRUE 0.977186 0.432  0.792   0.0000   8.47925
+2  70      TRUE 0.981417 0.536  0.704  34.5335   0.00000
+3  77      TRUE 0.999798 0.992  0.944 628.3608 636.84003
+4 143      TRUE 0.998826 0.944  0.784 283.0072 697.03527
+5 144      TRUE 0.994295 0.848  0.864  39.5592 459.73200

@@ -1,0 +1,74 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+                                                       model    logLik df
+1                                              common slopes -5837.596 77
+2 mesoregion-specific slopes (Tmax, humidity, precipitation) -5827.479 89
+       AIC   chisq          p
+1 11829.19      NA         NA
+2 11832.96 20.2344 0.06277974
+                     model                var                meso    rr    lo
+ No seasonal or year terms           temp_max              Sertão 0.992 0.918
+ No seasonal or year terms           temp_max       São Francisco 0.919 0.815
+ No seasonal or year terms           temp_max             Agreste 1.132 1.063
+ No seasonal or year terms           temp_max        Zona da Mata 1.061 0.878
+ No seasonal or year terms           temp_max Metropolitan Recife 0.926 0.816
+ No seasonal or year terms              hum10              Sertão 3.347 2.698
+ No seasonal or year terms              hum10       São Francisco 2.856 2.032
+ No seasonal or year terms              hum10             Agreste 4.175 3.062
+ No seasonal or year terms              hum10        Zona da Mata 2.929 1.238
+ No seasonal or year terms              hum10 Metropolitan Recife 1.806 0.968
+ No seasonal or year terms precipitation_lag1              Sertão 1.020 0.996
+ No seasonal or year terms precipitation_lag1       São Francisco 1.019 0.974
+ No seasonal or year terms precipitation_lag1             Agreste 1.015 0.992
+ No seasonal or year terms precipitation_lag1        Zona da Mata 1.026 0.989
+ No seasonal or year terms precipitation_lag1 Metropolitan Recife 1.010 0.995
+       Final specification           temp_max              Sertão 0.997 0.897
+       Final specification           temp_max       São Francisco 1.031 0.873
+       Final specification           temp_max             Agreste 1.150 1.058
+       Final specification           temp_max        Zona da Mata 0.904 0.723
+       Final specification           temp_max Metropolitan Recife 0.856 0.725
+       Final specification              hum10              Sertão 1.955 1.455
+       Final specification              hum10       São Francisco 1.409 0.888
+       Final specification              hum10             Agreste 1.540 0.896
+       Final specification              hum10        Zona da Mata 2.460 0.634
+       Final specification              hum10 Metropolitan Recife 0.554 0.211
+       Final specification precipitation_lag1              Sertão 0.988 0.961
+       Final specification precipitation_lag1       São Francisco 1.015 0.966
+       Final specification precipitation_lag1             Agreste 1.001 0.978
+       Final specification precipitation_lag1        Zona da Mata 1.009 0.967
+       Final specification precipitation_lag1 Metropolitan Recife 1.001 0.985
+   hi        p converged
+ 1.07 8.32e-01      TRUE
+ 1.04 1.67e-01      TRUE
+ 1.21 1.26e-04      TRUE
+ 1.28 5.38e-01      TRUE
+ 1.05 2.32e-01      TRUE
+ 4.15 4.85e-28      TRUE
+ 4.01 1.53e-09      TRUE
+ 5.69 1.70e-19      TRUE
+ 6.93 1.44e-02      TRUE
+ 3.37 6.30e-02      TRUE
+ 1.04 9.80e-02      TRUE
+ 1.07 4.16e-01      TRUE
+ 1.04 1.96e-01      TRUE
+ 1.06 1.67e-01      TRUE
+ 1.02 1.86e-01      TRUE
+ 1.11 9.56e-01      TRUE
+ 1.22 7.18e-01      TRUE
+ 1.25 1.01e-03      TRUE
+ 1.13 3.76e-01      TRUE
+ 1.01 6.77e-02      TRUE
+ 2.63 8.85e-06      TRUE
+ 2.24 1.45e-01      TRUE
+ 2.65 1.18e-01      TRUE
+ 9.55 1.93e-01      TRUE
+ 1.46 2.32e-01      TRUE
+ 1.02 3.87e-01      TRUE
+ 1.07 5.52e-01      TRUE
+ 1.03 9.17e-01      TRUE
+ 1.05 6.73e-01      TRUE
+ 1.02 9.21e-01      TRUE

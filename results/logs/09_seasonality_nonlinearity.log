@@ -1,0 +1,18 @@
+Warning messages:
+1: In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.17
+Current TMB package version is 1.9.19
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+2: package ‘dplyr’ was built under R version 4.5.2 
+# A tibble: 5 × 6
+  meso  cor_tmax_inc cor_prec_inc peak_inc_month peak_tmax_month peak_prec_month
+  <fct>        <dbl>        <dbl> <fct>          <fct>           <fct>          
+1 Sert…       -0.628        0.266 05             10              03             
+2 São …       -0.797       -0.147 05             10              03             
+3 Agre…       -0.753        0.765 05             11              06             
+4 Zona…       -0.735        0.853 06             11              06             
+5 Metr…       -0.888        0.626 07             11              05             
+            model      AIC      LRT_p
+1          linear 11933.02         NA
+2 spline humidity 11929.62 0.02474415
+3     spline Tmax 11935.87 0.56282299
